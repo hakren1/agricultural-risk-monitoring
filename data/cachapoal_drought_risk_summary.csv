@@ -1,0 +1,9 @@
+Risk_Class,Tier_Label,Short_Label,Drought_2019_2020_ha,Normal_2024_2025_ha,Drought_Share_Pct,Normal_Share_Pct,Net_Change_ha
+1,"1. Low Risk
+(Irrigated Resilient)",Low Risk (Irrigated),46540.81,98450.2,34.782046887087134,73.57627579844669,-51909.39
+2,"2. Moderate
+Water Stress",Moderate Stress,48434.14,25120.45,36.19701780900982,18.773645532270024,23313.69
+3,"3. High
+Water Stress",High Stress,36485.9,9115.8,27.267559041571744,6.812648576879278,27370.100000000002
+4,"4. Critical
+Drought Exposure",Critical Exposure,2346.14,1120.54,1.7533762623312874,0.8374300924039915,1225.6
